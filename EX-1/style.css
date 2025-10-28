@@ -1,0 +1,56 @@
+ body {
+    background: grey;
+    font-family: sans-serif;
+    
+}
+.box1, .box2, .box3 {
+    background-color: #ffffff;
+    border-radius: 5px;
+    margin: 0 100px 0 100px;
+    margin-bottom: 30px;
+    padding-left: 15px;
+    margin: auto;
+    width: 40%;
+    
+}
+.para {
+    padding-top: 20px;
+    text-align: left;
+}
+.but1, .but2, .but3 {
+    border-radius: 40px;
+    margin-bottom: 20px;
+    width: 130px;
+    height: 40px;
+    font-size: medium;
+}
+.but1 {
+    background-color: rgb(7, 115, 130);
+    color: #ffffff;
+}
+.but2 {
+    background-color: rgb(140, 218, 15);
+    color: black;
+}
+.but3 {
+    background-color: rgb(217, 18, 118);
+    color: white;
+}
+.but1:hover {
+    background-color: rgb(7, 115, 130);
+    cursor: pointer; 
+}
+
+.but2:hover {
+    background-color:rgb(140, 218, 15);
+    cursor: pointer;
+}
+
+.but3:hover {
+    background-color: rgb(217, 18, 118);
+    cursor: pointer;
+}
+
+
+
+

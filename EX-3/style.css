@@ -1,0 +1,15 @@
+/* TODO */
+button{
+    background-color: blueviolet;
+    height: 70px;
+    width: 150px;
+    font-size: 30px;
+    border-radius: 30px;
+    color: white;
+    border: 5px seagreen solid;
+}
+button:hover{
+    background-color: rgb(118, 15, 136);
+    cursor: pointer;
+
+}
